@@ -31,6 +31,5 @@ Excel, SQL, Power BI
 ## For a more comprehensive understanding of the report, and to view the full report article, all steps taken and images,
 Interactive Dashboard [Power BI](https://app.powerbi.com/view?r=eyJrIjoiMjRiZWEwYjMtNWRhYS00YjE0LWI1NzEtNzNhZWM2MTk5MTc3IiwidCI6IjUwZDc3ZGM3LTZhYjMtNGFmMi04NGY5LTBjODE0ZjAzY2UxNCJ9)
 
-Please click this [Medium link](https://medium.com/@fagbenlee/car-insurance-policy-dd39ecc94b9e)
 
 Thank you for reading.
